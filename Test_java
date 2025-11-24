@@ -1,0 +1,25 @@
+public class UserGreeter {
+
+  
+    private final String name;
+
+   
+    public UserGreeter(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Name cannot be empty"); // Rule 3 followed
+        }
+        this.name = name;
+    }
+
+   
+    public String greetUser() { 
+        
+        String message = "Hello, " + name + "! Welcome aboard.";
+        return message;  // Rule 2 followed: clear, simple return
+    }
+
+    public static void main(String[] args) {
+        UserGreeter user = new UserGreeter("Ameya");
+        System.out.println(user.greetUser());
+    }
+}
